@@ -1,0 +1,16 @@
+variable "nic_name" {}
+variable "ip_configuration_name" {}
+variable "private_ip_address_allocation" {}
+variable "vm_name" {}
+variable "rg_name" {}
+variable "location" {}
+variable "size" {}
+variable "caching" {}
+variable "storage_account_type" {}
+variable "publisher" {}
+variable "offer" {}
+variable "sku" {}
+variable "version" {}
+variable "pip_name" {}
+variable "subnet_name" {}
+variable "vnet_name" {}
